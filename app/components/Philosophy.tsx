@@ -1,12 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useState } from "react";
+import { useState, ReactElement } from "react";
 
 interface PhilosophyCard {
   title: string;
   description: string;
-  icon: JSX.Element;
+  icon: ReactElement;
   example: string;
   link: string;
   linkText: string;
